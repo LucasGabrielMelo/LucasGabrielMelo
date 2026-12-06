@@ -17,9 +17,9 @@ I am a undergraduate student in Electrical Engineering from the Federal Universi
 My main topics of interest are:
 
 <ul>
-  <li>Electromagnetism</li>
   <li>Photonic Integrated Circuits</li>
   <li>Optical Communications</li>
+  <li>Electromagnetism</li>
   <li>Telecommunications</li>
   <li>Digital Signal Processing</li>
 </ul>
