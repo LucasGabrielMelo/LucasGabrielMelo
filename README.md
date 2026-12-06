@@ -12,7 +12,7 @@ Here are some ideas to get you started:
 
 </div>
 
-I am a Electrical Engineering undergraduate from the Federal University of Campina Grande (UFCG), specializing in photonic integrated circuits (PICs). 
+I am a undergraduate student in Electrical Engineering from the Federal University of Campina Grande (UFCG), specializing in photonic integrated circuits (PICs). 
 
 My main topics of interest are:
 
@@ -20,7 +20,8 @@ My main topics of interest are:
   <li>Electromagnetism</li>
   <li>Photonic Integrated Circuits</li>
   <li>Optical Communications</li>
-  <li>telecommunications</li>
+  <li>Telecommunications</li>
+  <li>Digital Signal Processing</li>
 </ul>
 
 <p align="center">
